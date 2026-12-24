@@ -1,16 +1,15 @@
-## Hi there 👋
+### Xutsider
 
-<!--
-**RachinskiyV/RachinskiyV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study **cybersecurity** with a primary focus on **Blue Team** — defense, traffic observation, and understanding systems from the inside.  
+I also keep an eye on **Red Team** concepts to understand how attacks are actually shaped.
 
-Here are some ideas to get you started:
+My daily driver and favorite OS is **Parrot OS Security Edition** — built for security work, clean, and right at home in the terminal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Primary track:** Blue Team / defensive security
+- **Secondary interest:** Red Team & offensive mechanics
+- **OS & Environment:** Parrot OS Security Edition (daily driver, dual-boot), Linux terminal, networking, packet analysis
+- **Workflow:** Git, VS Code
+
+#### Notes
+- Quietly building reps in labs and CLI
+- Outside the terminal: street workout, chess, RPGs
