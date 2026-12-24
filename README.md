@@ -12,4 +12,4 @@ My daily driver and favorite OS is **Parrot OS Security Edition** — built for 
 
 #### Notes
 - Quietly building reps in labs and CLI
-- Outside the terminal: street workout, chess, RPGs
+- Outside the terminal: Steam, Spotify
